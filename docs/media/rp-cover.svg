@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="title">
+<title id="title">immersive-rp-gm v2 — текстовая ролевая игра</title>
+<defs><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#82694e" opacity=".21"/></pattern></defs>
+<rect width="960" height="330" fill="#f2e6cc"/><rect width="960" height="330" fill="url(#dots)"/>
+<g fill="none" stroke="#35291f"><rect x="21" y="21" width="918" height="288" rx="4" stroke-width="2"/><rect x="29" y="29" width="902" height="272" rx="2" opacity=".52"/><path d="M49 258H635M49 78H635" opacity=".45"/><circle cx="797" cy="166" r="109" stroke-width="1.7"/><circle cx="797" cy="166" r="102" opacity=".5"/></g>
+<g font-family="Georgia,DejaVu Serif,serif" fill="#261f19"><text x="58" y="67" font-size="17" font-weight="bold" letter-spacing="3" fill="#79372e">ПОЛЕВОЙ ЖУРНАЛ ГЕЙММАСТЕРА</text><text x="54" y="147" font-size="60" font-weight="bold">immersive-rp-gm</text><text x="58" y="199" font-size="30">Текстовая ролевая игра</text><text x="58" y="234" font-size="28">от первого лица</text><text x="59" y="286" font-size="16" letter-spacing="1.7">СЦЕНА  ·  ПЕРСОНАЖИ  ·  ПАМЯТЬ ПАРТИИ</text></g>
+<g stroke="#66372d" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M728 211Q762 187 795 209Q832 185 870 210L861 227Q832 220 798 233Q764 220 734 227Z"/><path d="M796 209L798 233M739 212q28-10 47 3m25-1q22-10 45-2M752 220q17-4 31 1m27 0q22-8 38-2"/>
+<path d="M768 198Q809 150 846 100Q847 148 814 176Q801 186 778 190"/><path d="M789 188Q783 153 808 130q16-17 38-30M803 170l-4-17m17 3 16-7m-10-7-3-16m14 5 9-4"/>
+<path d="M747 128h14m-7-7v14m93 45h18m-9-9v18m-113 3h9m-4.5-4.5v9"/>
+</g><g fill="#79372e"><path d="m765 95 3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><circle cx="875" cy="146" r="2"/></g>
+<rect x="763" y="250" width="68" height="32" rx="3" fill="#35291f"/><text x="797" y="273" text-anchor="middle" font-size="19" font-family="Georgia,serif" fill="#fff2d8">v2.0</text></svg>
